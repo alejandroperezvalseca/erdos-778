@@ -1,0 +1,38 @@
+name = "Star778"
+version = "0.1.0"
+defaultTargets = ["Star", "Fixed", "Levels", "Rows", "Degree", "Centers", "Decisive", "Prefix", "Cascade", "Exponential"]
+
+[[lean_lib]]
+name = "Star"
+
+[[lean_lib]]
+name = "Fixed"
+
+[[lean_lib]]
+name = "Levels"
+
+[[lean_lib]]
+name = "Rows"
+
+[[lean_lib]]
+name = "Degree"
+
+[[lean_lib]]
+name = "Centers"
+
+[[lean_lib]]
+name = "Decisive"
+
+[[lean_lib]]
+name = "Prefix"
+
+[[lean_lib]]
+name = "Cascade"
+
+[[lean_lib]]
+name = "Exponential"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.1"

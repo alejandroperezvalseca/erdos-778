@@ -1,0 +1,111 @@
+Erdos778.star_add_one {n : ℕ} (hn : 3 ≤ n) (h : Erdos778.AliceWinsStar n) : ¬Erdos778.AliceWinsStar (n + 1)
+Erdos778.star_add_two {n : ℕ} (hn : 3 ≤ n) (h : Erdos778.AliceWinsStar n) : ¬Erdos778.AliceWinsStar (n + 2)
+Erdos778.star_add_three {n : ℕ} (hn : 3 ≤ n) (hm : n % 4 ≠ 3) (h : Erdos778.AliceWinsStar n) :
+  ¬Erdos778.AliceWinsStar (n + 3)
+Erdos778.star_block {k i j : ℕ} (hk : 1 ≤ k) (hi : 4 * k ≤ i) (hi' : i < 4 * k + 4) (hj : 4 * k ≤ j)
+  (hj' : j < 4 * k + 4) (ai : Erdos778.AliceWinsStar i) (aj : Erdos778.AliceWinsStar j) : i = j
+Erdos778.star_count (n : ℕ) : 3 * n ≤ 4 * {i ∈ Finset.range n | ¬Erdos778.AliceWinsStar i}.card + 20
+Erdos778.star_density_three_quarters : 3 / 4 ≤ {n | ¬Erdos778.AliceWinsStar n}.lowerDensity
+'Erdos778.star_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_add_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_density_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fixed.classification {n : ℕ} (h : 2 ≤ n) : Fixed.HasPairing n ↔ n = 5
+'Fixed.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Levels.early_bound (t N : ℕ) : ↑(Levels.earlySizes t N).card ≤ 2 * ↑t + (↑t + 1) * (1 / 2 + Levels.error N)
+Levels.early_sparse (t : ℕ) : Filter.Tendsto (fun N => ↑(Levels.earlySizes t N).card / ↑N) Filter.atTop (nhds 0)
+Levels.wins {n t : ℕ} (h : Levels.Early t n) : Erdos778.AliceWinsStar n
+Levels.unrestricted {n t : ℕ} (hn : 3 ≤ n) (ht : n ≤ 2 * t) : Levels.Early t n ↔ Erdos778.AliceWinsStar n
+'Levels.early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.early_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rows.two_rows {n : ℕ} (hn : 5 ≤ n) (u v : Fin n) (hne : u ≠ v) :
+  Rows.Defence (Star.board (Rows.interior Finset.univ u v)) 1 ((Erdos778.boardEdges n).erase s(u, v)) false fun S =>
+    Star.Cover Finset.univ (insert s(u, v) S)
+Rows.max_degree {n : ℕ} (hn : 5 ≤ n) (u v : Fin n) (hne : u ≠ v) :
+  Rows.Defence (Star.board (Rows.interior Finset.univ u v)) 1 ((Erdos778.boardEdges n).erase s(u, v)) false fun S =>
+    have R := insert s(u, v) S;
+    (Erdos778.graphOf R).maxDegree ≤ (Erdos778.graphOf (Erdos778.boardEdges n \ R)).maxDegree
+'Rows.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.max_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Degree.first_sqrt {n : ℕ} (hn : 3 ≤ n) :
+  Star.Play false (Erdos778.boardEdges n) false fun S =>
+    ∃ i, Degree.bound n ≤ ↑(Star.score (Erdos778.boardEdges n \ S) i) - ↑(Star.score S i)
+Degree.second_sqrt {n : ℕ} (hn : 3 ≤ n) : Degree.bound n ≤ 2 * ↑(Levels.b (n + 2)) - (↑n + 1)
+'Degree.first_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Degree.second_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Centers.from_subgraph {n T d : ℕ} {L K η : ℝ} (hd : 0 < d) (hL : 1 ≤ L) (hη : 0 < η) (h1 : η < 1)
+  (hk : 2 * (L + 1) * ↑T ≤ K * ↑d ^ 2) {U : Star.Edges (Fin n)} (sub : U ⊆ Erdos778.boardEdges n) {x : Fin n → ℝ}
+  (hx : ∀ (i : Fin n), x i ≤ 0) : Centers.Protect (Centers.ceiling (↑d) L K η n) T U x
+Centers.prefix_bound {n T d : ℕ} {L η : ℝ} (hd : 0 < d) (hL : 1 ≤ L) (hη : 0 < η) (h1 : η < 1) :
+  Centers.Protect (Centers.ceiling (↑d) L (2 * (L + 1) * ↑T / ↑d ^ 2) η n) T (Erdos778.boardEdges n) fun x => 0
+'Centers.from_subgraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Centers.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.prescribe {n : ℕ} {e : Sym2 (Fin n)} (hn : 3 ≤ n) (h : Erdos778.AliceWinsStar n)
+  (he : e ∈ Erdos778.boardEdges n) : Star.Play false (Erdos778.boardEdges n) true fun A => Decisive.Low (A.erase e)
+Decisive.Plan.result {n : ℕ} {e : Sym2 (Fin n)} {Z : Finset (Fin n)} {P : Star.Edges (Fin n) → Prop} (hn : 3 ≤ n)
+  (h : Erdos778.AliceWinsStar n) (p : Decisive.Plan Z P) (he : e ∈ Erdos778.boardEdges n) :
+  ∃ A ⊆ Erdos778.boardEdges n, P A ∧ ∃ a ∈ Z, ∃ z, Decisive.Tight A e a z
+Decisive.Plan.size {n : ℕ} {Z : Finset (Fin n)} {P : Star.Edges (Fin n) → Prop} (hn : 3 ≤ n)
+  (h : Erdos778.AliceWinsStar n) (p : Decisive.Plan Z P) : n ≤ Z.card + 1
+Decisive.decisive {n : ℕ} {e : Sym2 (Fin n)} (hn : 3 ≤ n) (h : Erdos778.AliceWinsStar n)
+  (he : e ∈ Erdos778.boardEdges n) : ∃ A ⊆ Erdos778.boardEdges n, ∃ a z, Decisive.Tight A e a z
+'Decisive.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.Plan.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.Plan.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.decisive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.Exact.unique {n : ℕ} {U : Star.Edges (Fin n)} {v w : ℝ} {h : Sym2 (Fin n) → ℝ} (hn : 2 ≤ n)
+  (a : Decisive.Exact U h v) (b : Decisive.Exact U h w) : v = w
+'Decisive.Exact.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.prices {n : ℕ} {h : Sym2 (Fin n) → ℝ} {e : Sym2 (Fin n)} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (he : e ∈ Erdos778.boardEdges n) (lo : Decisive.Minimum h e) : Decisive.Exact (Erdos778.boardEdges n) h (2 + h e)
+'Decisive.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.offsets {n : ℕ} {u : Fin n → ℝ} {a b : Fin n} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n) (ne : a ≠ b)
+  (ha : ∀ (i : Fin n), u a ≤ u i) (hb : ∀ (i : Fin n), a ≠ i → u b ≤ u i) (span : ∀ (i : Fin n), u i ≤ u a + 2) :
+  Decisive.Exact (Erdos778.boardEdges n) (Decisive.pairs u) (2 + (u a + u b))
+'Decisive.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.deleted {n : ℕ} {M : Star.Edges (Fin n)} {h : Sym2 (Fin n) → ℝ} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M)
+  (hb : ∀ (i j : Fin n), i ≠ j → ↑(Star.score M i) + ↑(Star.score M j) + |h s(i, j)| ≤ 2) :
+  Decisive.Exact (Erdos778.boardEdges n \ M) h 0 ∧ Decisive.Exact (Erdos778.boardEdges n \ M) (-h) 0
+'Decisive.deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.matching {n : ℕ} {u : Fin n → ℝ} {M : Star.Edges (Fin n)} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M) (budget : ∀ (x : Fin n), ↑(Star.score M x) + |u x| ≤ 1) :
+  Decisive.Exact (Erdos778.boardEdges n \ M) (Decisive.pairs u) 0 ∧
+    Decisive.Exact (Erdos778.boardEdges n \ M) (-Decisive.pairs u) 0
+'Decisive.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.conditional_extremes {n : ℕ} {M : Star.Edges (Fin n)} {t : Bool} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M) (deg : ∀ (i : Fin n), Star.score M i ≤ 1)
+  (miss : ∃ i, Star.score M i = 0) {P : Star.Edges (Fin n) → Prop}
+  (plan : Star.Play false (Erdos778.boardEdges n \ M) t fun A => P A ∧ Decisive.Low A) :
+  ∃ A ⊆ Erdos778.boardEdges n \ M, P A ∧ ∃ x z, Decisive.Extremes M A x z
+'Decisive.conditional_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.scales {n D : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (r : ℕ) : PrefixGame.Safe (PrefixGame.scale n D r) (16 ^ r) U x
+PrefixGame.max_degree {n T D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (time : T ≤ 16 ^ r) : Centers.Protect (PrefixGame.scale n D r) T U x
+'PrefixGame.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.max_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.cascade {n k D : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hk : 0 < k) (hkn : 16 * n ≤ k ^ 2) (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (p r : ℕ) : PrefixGame.Safe (↑p * ↑k + PrefixGame.scale n D r) (4 ^ p * 16 ^ r) U x
+PrefixGame.cascade_degree {n T k D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {p : ℕ} (hk : 0 < k)
+  (hkn : 16 * n ≤ k ^ 2) (hD : 0 < D) (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n)
+  (init : ∀ (i : Fin n), x i ≤ 0) (time : T ≤ 4 ^ p * 16 ^ r) : Centers.Protect (↑p * ↑k + PrefixGame.scale n D r) T U x
+'PrefixGame.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.cascade_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.exponential_reduction {n T S : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {z d B : ℝ} (hz : 0 < z)
+  (hd : 0 ≤ d) (nn : 0 ≤ B) (bound : PrefixGame.ExpLayer.price n z ≤ ↑S * PrefixGame.ExpLayer.credit z d)
+  (sub : U ⊆ Erdos778.boardEdges n) (small : PrefixGame.Safe B S U fun x => 0) (initial : ∀ (i : Fin n), x i ≤ 0) :
+  PrefixGame.Safe (d + B) T U x
+PrefixGame.exponential_degree {n T D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {z d : ℝ} (hz : 0 < z) (hd : 0 ≤ d)
+  (bound : ↑n * Real.exp (z + ↑n * z ^ 2 / 2) ≤ 16 ^ r * (Real.exp (z * (d - 1)) * (Real.exp (z ^ 2 / 2) - 1)))
+  (hD : 0 < D) (pow : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n)
+  (initial : ∀ (i : Fin n), x i ≤ 0) : Centers.Protect (d + PrefixGame.scale n D r) T U x
+'PrefixGame.exponential_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.exponential_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

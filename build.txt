@@ -1,0 +1,211 @@
+Dependency mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Dependency plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+Dependency LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+Dependency importGraph e928b72544873815af278d38681b31c0293588e3
+Dependency proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+Dependency aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+Dependency Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Dependency batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Dependency Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+BEGIN Star 2026-12-22T21:11:13+00:00
+✔ [613/647] Built Star.Play (19s)
+✔ [977/1012] Built Star.Game (7.3s)
+✔ [1236/1244] Built Star.Board (7.9s)
+✔ [1237/1244] Built Star.Spokes (7.1s)
+✔ [1238/1245] Built Star.Bridge (5.5s)
+✔ [1239/1245] Built Star.Copy (5.7s)
+✔ [1241/1245] Built Star.Center (7.9s)
+✔ [1242/1250] Built Star.Pair (7.0s)
+✔ [1243/1250] Built Star.TwoSide (15s)
+✔ [1245/1256] Built Star.Two (41s)
+✔ [1743/1745] Built Star.Frequency (25s)
+✔ [1744/1745] Built Star (8.9s)
+Build completed successfully (1745 jobs).
+BEGIN Fixed 2026-12-22T21:14:13+00:00
+✔ [967/976] Built Fixed.Table (12s)
+✔ [968/976] Built Fixed.Sizes (13s)
+✔ [969/976] Built Fixed.Five (5.7s)
+✔ [970/976] Built Fixed.Hall (4.9s)
+✔ [971/976] Built Fixed.Count (6.2s)
+✔ [972/976] Built Fixed.Internal (5.0s)
+✔ [973/976] Built Fixed.Maximum (8.6s)
+✔ [974/976] Built Fixed.Small (7.0s)
+✔ [975/976] Built Fixed (4.6s)
+Build completed successfully (976 jobs).
+BEGIN Levels 2026-12-22T21:15:31+00:00
+✔ [1240/1245] Built Levels.Guard (16s)
+✔ [1242/1245] Built Levels.Outside (11s)
+✔ [1243/1250] Built Levels.Early (6.7s)
+✔ [1244/1255] Built Levels.Connect (20s)
+✔ [1734/1736] Built Levels.Potential (17s)
+✔ [2159/2163] Built Levels.Jumps (5.2s)
+✔ [2160/2163] Built Levels.Upper (115s)
+✔ [2161/2163] Built Levels.Frequency (205s)
+✔ [2162/2163] Built Levels (150s)
+Build completed successfully (2163 jobs).
+BEGIN Rows 2026-12-22T21:24:54+00:00
+✔ [1245/1263] Built Rows.Bias (23s)
+✔ [1247/1263] Built Rows.Exchange (7.4s)
+✔ [1248/1263] Built Rows.Core (9.9s)
+✔ [1249/1263] Built Rows.Layout (10s)
+✔ [1250/1263] Built Rows.Interleave (9.7s)
+✔ [1251/1263] Built Rows.Pieces (9.6s)
+✔ [1252/1263] Built Rows.Three (7.7s)
+✔ [1253/1263] Built Rows.Fit (6.9s)
+✔ [1254/1263] Built Rows.Lift (7.7s)
+✔ [1255/1263] Built Rows.Profile (9.3s)
+✔ [1256/1263] Built Rows.Spare (10s)
+✔ [1257/1263] Built Rows.Free (8.4s)
+✔ [1258/1263] Built Rows.Lead (8.8s)
+✔ [1259/1263] Built Rows.Follow (9.0s)
+✔ [1260/1263] Built Rows.Endgame (6.8s)
+✔ [1261/1263] Built Rows.Placement (7.1s)
+✔ [1262/1263] Built Rows (6.5s)
+Build completed successfully (1263 jobs).
+BEGIN Degree 2026-12-22T21:27:48+00:00
+✔ [1259/1262] Built Degree.Variance (17s)
+✔ [1260/1262] Built Degree.Available (10s)
+✔ [1261/1267] Built Degree.Lower (9.5s)
+✔ [1594/1595] Built Degree (17s)
+Build completed successfully (1595 jobs).
+BEGIN Centers 2026-12-22T21:28:53+00:00
+✔ [1258/1265] Built Centers.Averages (17s)
+✔ [1259/1265] Built Centers.Edges (9.7s)
+✔ [1260/1265] Built Centers.Special (16s)
+✔ [1261/1265] Built Centers.Energy (19s)
+✔ [1262/1265] Built Centers.Record (6.3s)
+✔ [1263/1265] Built Centers.Ordinary (7.6s)
+✔ [1264/1265] Built Centers.Ready (9.8s)
+✔ [1988/1991] Built Centers.Limit (42s)
+✔ [1989/1991] Built Centers.Strategy (23s)
+✔ [1990/1991] Built Centers (19s)
+Build completed successfully (1991 jobs).
+BEGIN Decisive 2026-12-22T21:31:55+00:00
+✔ [1244/1259] Built Decisive.Core (10s)
+✔ [1254/1259] Built Decisive.Value (4.7s)
+✔ [1255/1259] Built Decisive.Deleted (4.5s)
+✔ [1256/1259] Built Decisive.Offsets (4.1s)
+✔ [1257/1259] Built Decisive.Extremes (4.5s)
+✔ [1258/1259] Built Decisive (3.8s)
+Build completed successfully (1259 jobs).
+BEGIN Prefix 2026-12-22T21:32:34+00:00
+✔ [1990/1994] Built Prefix.Reserve (16s)
+✔ [1991/1994] Built Prefix.Frame (14s)
+✔ [1992/1994] Built Prefix.Recurse (6.9s)
+✔ [1993/1994] Built Prefix (7.6s)
+Build completed successfully (1994 jobs).
+BEGIN Cascade 2026-12-22T21:33:25+00:00
+✔ [1994/1995] Built Cascade (33s)
+Build completed successfully (1995 jobs).
+BEGIN Exponential 2026-12-22T21:34:10+00:00
+✔ [2171/2174] Built Exponential.Charge (27s)
+✔ [2172/2174] Built Exponential.Reply (32s)
+✔ [2173/2174] Built Exponential (11s)
+Build completed successfully (2174 jobs).
+Build completed successfully (2240 jobs).
+Erdos778.star_add_three {n : ℕ} (hn : 3 ≤ n) (hm : n % 4 ≠ 3) (h : Erdos778.AliceWinsStar n) :
+  ¬Erdos778.AliceWinsStar (n + 3)
+Erdos778.star_block {k i j : ℕ} (hk : 1 ≤ k) (hi : 4 * k ≤ i) (hi' : i < 4 * k + 4) (hj : 4 * k ≤ j)
+  (hj' : j < 4 * k + 4) (ai : Erdos778.AliceWinsStar i) (aj : Erdos778.AliceWinsStar j) : i = j
+Erdos778.star_density_three_quarters : 3 / 4 ≤ {n | ¬Erdos778.AliceWinsStar n}.lowerDensity
+'Erdos778.star_add_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos778.star_density_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fixed.classification {n : ℕ} (h : 2 ≤ n) : Fixed.HasPairing n ↔ n = 5
+'Fixed.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Levels.early_bound (t N : ℕ) : ↑(Levels.earlySizes t N).card ≤ 2 * ↑t + (↑t + 1) * (1 / 2 + Levels.error N)
+Levels.early_sparse (t : ℕ) : Filter.Tendsto (fun N => ↑(Levels.earlySizes t N).card / ↑N) Filter.atTop (nhds 0)
+Levels.wins {n t : ℕ} (h : Levels.Early t n) : Erdos778.AliceWinsStar n
+Levels.unrestricted {n t : ℕ} (hn : 3 ≤ n) (ht : n ≤ 2 * t) : Levels.Early t n ↔ Erdos778.AliceWinsStar n
+'Levels.early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.early_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Levels.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rows.two_rows {n : ℕ} (hn : 5 ≤ n) (u v : Fin n) (hne : u ≠ v) :
+  Rows.Defence (Star.board (Rows.interior Finset.univ u v)) 1 ((Erdos778.boardEdges n).erase s(u, v)) false fun S =>
+    Star.Cover Finset.univ (insert s(u, v) S)
+Rows.max_degree {n : ℕ} (hn : 5 ≤ n) (u v : Fin n) (hne : u ≠ v) :
+  Rows.Defence (Star.board (Rows.interior Finset.univ u v)) 1 ((Erdos778.boardEdges n).erase s(u, v)) false fun S =>
+    have R := insert s(u, v) S;
+    (Erdos778.graphOf R).maxDegree ≤ (Erdos778.graphOf (Erdos778.boardEdges n \ R)).maxDegree
+'Rows.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.max_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Degree.first_sqrt {n : ℕ} (hn : 3 ≤ n) :
+  Star.Play false (Erdos778.boardEdges n) false fun S =>
+    ∃ i, Degree.bound n ≤ ↑(Star.score (Erdos778.boardEdges n \ S) i) - ↑(Star.score S i)
+Degree.second_sqrt {n : ℕ} (hn : 3 ≤ n) : Degree.bound n ≤ 2 * ↑(Levels.b (n + 2)) - (↑n + 1)
+'Degree.first_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Degree.second_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Centers.from_subgraph {n T d : ℕ} {L K η : ℝ} (hd : 0 < d) (hL : 1 ≤ L) (hη : 0 < η) (h1 : η < 1)
+  (hk : 2 * (L + 1) * ↑T ≤ K * ↑d ^ 2) {U : Star.Edges (Fin n)} (sub : U ⊆ Erdos778.boardEdges n) {x : Fin n → ℝ}
+  (hx : ∀ (i : Fin n), x i ≤ 0) : Centers.Protect (Centers.ceiling (↑d) L K η n) T U x
+Centers.prefix_bound {n T d : ℕ} {L η : ℝ} (hd : 0 < d) (hL : 1 ≤ L) (hη : 0 < η) (h1 : η < 1) :
+  Centers.Protect (Centers.ceiling (↑d) L (2 * (L + 1) * ↑T / ↑d ^ 2) η n) T (Erdos778.boardEdges n) fun x => 0
+'Centers.from_subgraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Centers.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.prescribe {n : ℕ} {e : Sym2 (Fin n)} (hn : 3 ≤ n) (h : Erdos778.AliceWinsStar n)
+  (he : e ∈ Erdos778.boardEdges n) : Star.Play false (Erdos778.boardEdges n) true fun A => Decisive.Low (A.erase e)
+Decisive.Plan.result {n : ℕ} {e : Sym2 (Fin n)} {Z : Finset (Fin n)} {P : Star.Edges (Fin n) → Prop} (hn : 3 ≤ n)
+  (h : Erdos778.AliceWinsStar n) (p : Decisive.Plan Z P) (he : e ∈ Erdos778.boardEdges n) :
+  ∃ A ⊆ Erdos778.boardEdges n, P A ∧ ∃ a ∈ Z, ∃ z, Decisive.Tight A e a z
+Decisive.Plan.size {n : ℕ} {Z : Finset (Fin n)} {P : Star.Edges (Fin n) → Prop} (hn : 3 ≤ n)
+  (h : Erdos778.AliceWinsStar n) (p : Decisive.Plan Z P) : n ≤ Z.card + 1
+'Decisive.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.Plan.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.Plan.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Decisive.decisive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.Exact.unique {n : ℕ} {U : Star.Edges (Fin n)} {v w : ℝ} {h : Sym2 (Fin n) → ℝ} (hn : 2 ≤ n)
+  (a : Decisive.Exact U h v) (b : Decisive.Exact U h w) : v = w
+'Decisive.Exact.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.prices {n : ℕ} {h : Sym2 (Fin n) → ℝ} {e : Sym2 (Fin n)} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (he : e ∈ Erdos778.boardEdges n) (lo : Decisive.Minimum h e) : Decisive.Exact (Erdos778.boardEdges n) h (2 + h e)
+'Decisive.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.offsets {n : ℕ} {u : Fin n → ℝ} {a b : Fin n} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n) (ne : a ≠ b)
+  (ha : ∀ (i : Fin n), u a ≤ u i) (hb : ∀ (i : Fin n), a ≠ i → u b ≤ u i) (span : ∀ (i : Fin n), u i ≤ u a + 2) :
+  Decisive.Exact (Erdos778.boardEdges n) (Decisive.pairs u) (2 + (u a + u b))
+'Decisive.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.deleted {n : ℕ} {M : Star.Edges (Fin n)} {h : Sym2 (Fin n) → ℝ} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M)
+  (hb : ∀ (i j : Fin n), i ≠ j → ↑(Star.score M i) + ↑(Star.score M j) + |h s(i, j)| ≤ 2) :
+  Decisive.Exact (Erdos778.boardEdges n \ M) h 0 ∧ Decisive.Exact (Erdos778.boardEdges n \ M) (-h) 0
+'Decisive.deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.matching {n : ℕ} {u : Fin n → ℝ} {M : Star.Edges (Fin n)} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M) (budget : ∀ (x : Fin n), ↑(Star.score M x) + |u x| ≤ 1) :
+  Decisive.Exact (Erdos778.boardEdges n \ M) (Decisive.pairs u) 0 ∧
+    Decisive.Exact (Erdos778.boardEdges n \ M) (-Decisive.pairs u) 0
+'Decisive.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Decisive.conditional_extremes {n : ℕ} {M : Star.Edges (Fin n)} {t : Bool} (hn : 3 ≤ n) (w : Erdos778.AliceWinsStar n)
+  (sub : M ⊆ Erdos778.boardEdges n) (hm : Finset.Nonempty M) (deg : ∀ (i : Fin n), Star.score M i ≤ 1)
+  (miss : ∃ i, Star.score M i = 0) {P : Star.Edges (Fin n) → Prop}
+  (plan : Star.Play false (Erdos778.boardEdges n \ M) t fun A => P A ∧ Decisive.Low A) :
+  ∃ A ⊆ Erdos778.boardEdges n \ M, P A ∧ ∃ x z, Decisive.Extremes M A x z
+'Decisive.conditional_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.scales {n D : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (r : ℕ) : PrefixGame.Safe (PrefixGame.scale n D r) (16 ^ r) U x
+PrefixGame.max_degree {n T D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (time : T ≤ 16 ^ r) : Centers.Protect (PrefixGame.scale n D r) T U x
+'PrefixGame.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.max_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.cascade {n k D : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} (hk : 0 < k) (hkn : 16 * n ≤ k ^ 2) (hD : 0 < D)
+  (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n) (init : ∀ (i : Fin n), x i ≤ 0)
+  (p r : ℕ) : PrefixGame.Safe (↑p * ↑k + PrefixGame.scale n D r) (4 ^ p * 16 ^ r) U x
+PrefixGame.cascade_degree {n T k D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {p : ℕ} (hk : 0 < k)
+  (hkn : 16 * n ≤ k ^ 2) (hD : 0 < D) (hd : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n)
+  (init : ∀ (i : Fin n), x i ≤ 0) (time : T ≤ 4 ^ p * 16 ^ r) : Centers.Protect (↑p * ↑k + PrefixGame.scale n D r) T U x
+'PrefixGame.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.cascade_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrefixGame.exponential_reduction {n T S : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {z d B : ℝ} (hz : 0 < z)
+  (hd : 0 ≤ d) (nn : 0 ≤ B) (bound : PrefixGame.ExpLayer.price n z ≤ ↑S * PrefixGame.ExpLayer.credit z d)
+  (sub : U ⊆ Erdos778.boardEdges n) (small : PrefixGame.Safe B S U fun x => 0) (initial : ∀ (i : Fin n), x i ≤ 0) :
+  PrefixGame.Safe (d + B) T U x
+PrefixGame.exponential_degree {n T D r : ℕ} {U : Star.Edges (Fin n)} {x : Fin n → ℝ} {z d : ℝ} (hz : 0 < z) (hd : 0 ≤ d)
+  (bound : ↑n * Real.exp (z + ↑n * z ^ 2 / 2) ≤ 16 ^ r * (Real.exp (z * (d - 1)) * (Real.exp (z ^ 2 / 2) - 1)))
+  (hD : 0 < D) (pow : 128 * (PrefixGame.height n + 1) ≤ ↑D ^ 4) (sub : U ⊆ Erdos778.boardEdges n)
+  (initial : ∀ (i : Fin n), x i ≤ 0) : Centers.Protect (d + PrefixGame.scale n D r) T U x
+'PrefixGame.exponential_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixGame.exponential_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+END 2026-12-22T21:35:50+00:00
