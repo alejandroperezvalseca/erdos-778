@@ -2,7 +2,19 @@
 
 Alice and Bob alternately claim one unclaimed edge of $K_n$, Alice first. Once all edges are claimed, Alice wins exactly when her maximum degree is **strictly** larger than Bob's. A tie is a win for Bob. See [Erdős 778](https://www.erdosproblems.com/778) and [the Lean game definition](Star/Game.lean).
 
-**Main result.** For each positive integer $k$, Bob wins for at least three of the orders $4k,4k+1,4k+2,4k+3$. The set of orders for which Bob wins has lower natural density at least $3/4$. The general question for $n\ge4$ remains open in this work.
+## Every interval of four consecutive orders
+
+**Bob wins at least three of the four games of orders $j,j+1,j+2,j+3$ for every $j\ge 3$.** The starting point is sharp, since Alice wins at both 2 and 3. More generally, Bob wins at least $\lfloor 3L/4\rfloor$ of the orders in $[j,j+L)$ for every $j\ge 3$ and every nonnegative integer $L$. Whether Bob wins for every $n\ge 4$ remains open in this work.
+
+The key step rules out Alice wins at both $m$ and $m+3$ when $m\ge 7$ and $m\equiv 3\pmod 4$. This extends the distance-three conclusion of [AfwAllah's proof](https://github.com/srfahd/erdos-778/blob/8ac2617069a4521ec25b9758167e47300a26943b/degree.md). It strengthens the conclusion for individual intervals while leaving the known lower density bound of $3/4$ unchanged.
+
+* [Read the proof and run the standalone Lean project](intervals/README.md).
+* [The missing residue and separation](intervals/Star/Interval.lean) and [the sharp endpoint, arbitrary lengths and stronger winning condition](intervals/Star/Sharp.lean) give the main Lean statements.
+* [Verification notes](intervals/VERIFY.md) cover the 38 project modules, the axiom report and the finite strategy tables. Run the new project's commands from the **`intervals/`** directory.
+
+## Earlier project at the repository root
+
+The [original version](https://github.com/alejandroperezvalseca/erdos-778/tree/7f72967eba89fba039ae610eab354eebc84e34c8) covers the blocks $4k,4k+1,4k+2,4k+3$ for $k\ge 1$, the lower density bound of $3/4$ and several related results. The rest of this page describes that project. Its commands run from the repository root.
 
 ## Reproduce the checks
 
@@ -41,7 +53,7 @@ A pair of Alice wins in one block would have gap one, two or three. Only the gap
 | [Degree](Degree.lean) | In separate one-sided games, a player can force a signed degree of at least $\sqrt{(n^2-1)/(112n)}$ when moving first on $n\ge3$ vertices or second on $n+2$ vertices. |
 | [Centers](Centers.lean), [Prefix](Prefix.lean), [Cascade](Cascade.lean), [Exponential](Exponential.lean) | Finite inequalities and strategy reductions for auxiliary games controlling one side of the degree discrepancy. Exact numerical hypotheses are printed by [Check.lean](Check.lean). |
 
-The formalization covers the displayed blocks. The extension to **every** sliding four-term interval uses a separate argument and finite computation for $m\equiv3\pmod4$. The gap-five result, finite strategy certificates, asymptotic deductions from the auxiliary inequalities and conjectures on optimal openings are outside this release.
+The [separate interval project](intervals/README.md) extends the block result to every starting order from three onwards. The gap-five result, asymptotic deductions from the auxiliary inequalities and conjectures on optimal openings are outside the scope of these packages.
 
 ## Sources and attribution
 

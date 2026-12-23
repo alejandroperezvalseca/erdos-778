@@ -1,0 +1,47 @@
+Erdos778.star_add_one {n : ℕ} (hn : 3 ≤ n) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 1)
+'Erdos778.star_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_two {n : ℕ} (hn : 3 ≤ n) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 2)
+'Erdos778.star_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three {n : ℕ} (hn : 3 ≤ n) (hm : n % 4 ≠ 3) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 3)
+'Erdos778.star_add_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.classify {L : List Star.Gap.Tile} (base : Star.Gap.UnitStart L) (cover : ∀ t ∈ L, Star.Gap.Covered L t)
+  {G : Star.Gap.Pos} {H : Finset ℕ} (legal : Star.Gap.Legal G H) (m : Star.Gap.Middle G) : Star.Gap.Listed L G
+'Star.Gap.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.covers_atlas (t : Star.Gap.Tile) : t ∈ Star.Gap.atlas → Star.Gap.Covered Star.Gap.atlas t
+'Star.Gap.covers_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.strong {H : Finset ℕ} (hn : 7 ≤ #H) (hm : #H % 4 = 3)
+  (h : Star.Play false (Star.board H) false (Star.Peak H)) : Star.Play false (Star.board H) false (Star.Gap.Raised H)
+'Star.Gap.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.transfer {n : ℕ} (hn : 7 ≤ n) (hm : n % 4 = 3)
+  (first : ∀ (H : Finset ℕ), #H = n → Star.Play false (Star.board H) false (Star.Gap.Raised H)) : ¬AliceWinsStar (n + 3)
+'Star.Gap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three_of_mod_four_eq_three {m : ℕ} (hm : 7 ≤ m) (hr : m % 4 = 3) (win : AliceWinsStar m) :
+  ¬AliceWinsStar (m + 3)
+'Erdos778.star_add_three_of_mod_four_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three_all {m : ℕ} (hm : 4 ≤ m) (win : AliceWinsStar m) : ¬AliceWinsStar (m + 3)
+'Erdos778.star_add_three_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_separation {m n : ℕ} (hm : 4 ≤ m) (hlt : m < n) (am : AliceWinsStar m) (an : AliceWinsStar n) : m + 4 ≤ n
+'Erdos778.star_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_interval_unique {j m n : ℕ} (hj : 4 ≤ j) (hm : m ∈ Ico j (j + 4)) (hn : n ∈ Ico j (j + 4))
+  (am : AliceWinsStar m) (an : AliceWinsStar n) : m = n
+'Erdos778.star_interval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_four_consecutive (j : ℕ) (hj : 4 ≤ j) : 3 ≤ #({n ∈ Ico j (j + 4) | ¬AliceWinsStar n})
+'Erdos778.star_four_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.raise_strategy {n : ℕ} (hn : 4 ≤ n) (a : AliceWinsStar n) :
+  BiasedFirstWins n 1 1 fun R B => (graphOf B).maxDegree < (graphOf R).maxDegree ∧ n + 2 ≤ 2 * (graphOf R).maxDegree
+'Star.Gap.raise_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_strong_iff {n : ℕ} (hn : 4 ≤ n) :
+  AliceWinsStar n ↔
+    BiasedFirstWins n 1 1 fun r b => (graphOf b).maxDegree < (graphOf r).maxDegree ∧ n + 2 ≤ 2 * (graphOf r).maxDegree
+'Erdos778.star_strong_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.tiny {n : ℕ} (hn : n = 2 ∨ n = 3) : AliceWinsStar n
+'Star.Gap.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.six : ¬AliceWinsStar 6
+'Star.Gap.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_separation_from_three {m n : ℕ} (hm : 3 ≤ m) (hlt : m < n) (am : AliceWinsStar m) (an : AliceWinsStar n) :
+  m + 4 ≤ n
+'Erdos778.star_separation_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_interval_lower (j L : ℕ) (hj : 3 ≤ j) : 3 * L / 4 ≤ #({n ∈ Ico j (j + L) | ¬AliceWinsStar n})
+'Erdos778.star_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_four_consecutive_iff (j : ℕ) : 3 ≤ #({n ∈ Ico j (j + 4) | ¬AliceWinsStar n}) ↔ 3 ≤ j
+'Erdos778.star_four_consecutive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

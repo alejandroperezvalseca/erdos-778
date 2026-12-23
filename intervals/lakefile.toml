@@ -1,0 +1,12 @@
+name = "Star778"
+version = "0.2.0"
+defaultTargets = ["Star"]
+
+[[lean_lib]]
+name = "Star"
+globs = ["Star", "Star.Interval", "Star.Sharp"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.1"

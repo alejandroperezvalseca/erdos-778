@@ -1,0 +1,110 @@
+Dependency mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Dependency plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+Dependency LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+Dependency importGraph e928b72544873815af278d38681b31c0293588e3
+Dependency proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+Dependency aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+Dependency Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Dependency batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Dependency Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+START 2026-12-22T23:58:10+00:00
+✔ [613/643] Built Star.Play (11s)
+✔ [977/997] Built Star.Game (9.4s)
+✔ [1239/1255] Built Star.Board (8.1s)
+✔ [1240/1255] Built Star.Spokes (11s)
+✔ [1241/1255] Built Star.Bridge (9.8s)
+✔ [1242/1255] Built Star.Copy (6.5s)
+✔ [1243/1255] Built Star.Center (6.6s)
+✔ [1244/1255] Built Star.Pair (6.5s)
+✔ [1245/1255] Built Star.TwoSide (7.5s)
+✔ [1246/1255] Built Star.Two (5.6s)
+✔ [1247/1255] Built Star.Gap.Position (4.0s)
+✔ [1248/1255] Built Star.Gap.Relabel (12s)
+✔ [1249/1255] Built Star.Gap.Pad (5.6s)
+✔ [1250/1255] Built Star.Gap.Code (7.8s)
+✔ [1251/1255] Built Star.Gap.Plan (6.1s)
+✔ [1252/1255] Built Star.Gap.Orbit (5.2s)
+✔ [1253/1255] Built Star.Gap.Terminal (4.1s)
+✔ [1254/1255] Built Star.Gap.Rule (4.2s)
+✔ [1255/1255] Built Star.Gap.Atlas (5.5s)
+Build completed successfully (1255 jobs).
+✔ [1256/1256] Built Star.Gap.Rows0 (19s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows1 (36s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows2 (41s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows3 (27s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows4 (38s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows5 (57s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows6 (63s)
+Build completed successfully (1256 jobs).
+✔ [1256/1256] Built Star.Gap.Rows7 (129s)
+Build completed successfully (1256 jobs).
+✔ [1746/1773] Built Star.Frequency (63s)
+✔ [1748/1773] Built Star (44s)
+✔ [1756/1773] Built Star.Gap.Names (18s)
+✔ [1765/1773] Built Star.Gap.Closure (11s)
+✔ [1766/1773] Built Star.Gap.Full (5.9s)
+✔ [1767/1773] Built Star.Gap.All (4.0s)
+✔ [1768/1773] Built Star.Gap.Ticket (5.0s)
+✔ [1769/1773] Built Star.Gap.Strategy (8.7s)
+✔ [1770/1773] Built Star.Interval (34s)
+✔ [1771/1773] Built Star.Gap.Endpoint (29s)
+✔ [1772/1773] Built Star.Sharp (27s)
+Build completed successfully (1773 jobs).
+BUILT 2026-12-23T00:12:45+00:00
+Erdos778.star_add_one {n : ℕ} (hn : 3 ≤ n) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 1)
+'Erdos778.star_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_two {n : ℕ} (hn : 3 ≤ n) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 2)
+'Erdos778.star_add_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three {n : ℕ} (hn : 3 ≤ n) (hm : n % 4 ≠ 3) (h : AliceWinsStar n) : ¬AliceWinsStar (n + 3)
+'Erdos778.star_add_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.classify {L : List Star.Gap.Tile} (base : Star.Gap.UnitStart L) (cover : ∀ t ∈ L, Star.Gap.Covered L t)
+  {G : Star.Gap.Pos} {H : Finset ℕ} (legal : Star.Gap.Legal G H) (m : Star.Gap.Middle G) : Star.Gap.Listed L G
+'Star.Gap.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.covers_atlas (t : Star.Gap.Tile) : t ∈ Star.Gap.atlas → Star.Gap.Covered Star.Gap.atlas t
+'Star.Gap.covers_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.strong {H : Finset ℕ} (hn : 7 ≤ #H) (hm : #H % 4 = 3)
+  (h : Star.Play false (Star.board H) false (Star.Peak H)) : Star.Play false (Star.board H) false (Star.Gap.Raised H)
+'Star.Gap.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.transfer {n : ℕ} (hn : 7 ≤ n) (hm : n % 4 = 3)
+  (first : ∀ (H : Finset ℕ), #H = n → Star.Play false (Star.board H) false (Star.Gap.Raised H)) : ¬AliceWinsStar (n + 3)
+'Star.Gap.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three_of_mod_four_eq_three {m : ℕ} (hm : 7 ≤ m) (hr : m % 4 = 3) (win : AliceWinsStar m) :
+  ¬AliceWinsStar (m + 3)
+'Erdos778.star_add_three_of_mod_four_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_add_three_all {m : ℕ} (hm : 4 ≤ m) (win : AliceWinsStar m) : ¬AliceWinsStar (m + 3)
+'Erdos778.star_add_three_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_separation {m n : ℕ} (hm : 4 ≤ m) (hlt : m < n) (am : AliceWinsStar m) (an : AliceWinsStar n) : m + 4 ≤ n
+'Erdos778.star_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_interval_unique {j m n : ℕ} (hj : 4 ≤ j) (hm : m ∈ Ico j (j + 4)) (hn : n ∈ Ico j (j + 4))
+  (am : AliceWinsStar m) (an : AliceWinsStar n) : m = n
+'Erdos778.star_interval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_four_consecutive (j : ℕ) (hj : 4 ≤ j) : 3 ≤ #({n ∈ Ico j (j + 4) | ¬AliceWinsStar n})
+'Erdos778.star_four_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.raise_strategy {n : ℕ} (hn : 4 ≤ n) (a : AliceWinsStar n) :
+  BiasedFirstWins n 1 1 fun R B => (graphOf B).maxDegree < (graphOf R).maxDegree ∧ n + 2 ≤ 2 * (graphOf R).maxDegree
+'Star.Gap.raise_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_strong_iff {n : ℕ} (hn : 4 ≤ n) :
+  AliceWinsStar n ↔
+    BiasedFirstWins n 1 1 fun r b => (graphOf b).maxDegree < (graphOf r).maxDegree ∧ n + 2 ≤ 2 * (graphOf r).maxDegree
+'Erdos778.star_strong_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.tiny {n : ℕ} (hn : n = 2 ∨ n = 3) : AliceWinsStar n
+'Star.Gap.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Star.Gap.six : ¬AliceWinsStar 6
+'Star.Gap.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_separation_from_three {m n : ℕ} (hm : 3 ≤ m) (hlt : m < n) (am : AliceWinsStar m) (an : AliceWinsStar n) :
+  m + 4 ≤ n
+'Erdos778.star_separation_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_interval_lower (j L : ℕ) (hj : 3 ≤ j) : 3 * L / 4 ≤ #({n ∈ Ico j (j + L) | ¬AliceWinsStar n})
+'Erdos778.star_interval_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos778.star_four_consecutive_iff (j : ℕ) : 3 ≤ #({n ∈ Ico j (j + 4) | ¬AliceWinsStar n}) ↔ 3 ≤ j
+'Erdos778.star_four_consecutive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+19 declarations checked. Each reports propext, Classical.choice and Quot.sound.
+VERIFIED 2026-12-23T00:13:01+00:00
